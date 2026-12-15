@@ -53,4 +53,4 @@ footer a:hover, #post a:hover { color: #666; }
 
 /* Claude Monet, Water Lilies (1916), public domain: https://commons.wikimedia.org/wiki/File:Monet_Water_Lilies_1916.jpg */
 body { position: relative; z-index: 0; }
-body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: url("monet-water-lilies.jpg") center / cover no-repeat; opacity: .32; filter: grayscale(100%); }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: url("monet-water-lilies.jpg") center / cover no-repeat; opacity: .32;  }
