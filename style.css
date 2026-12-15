@@ -31,3 +31,22 @@ footer a:hover { color: #103f3c; }
 #post a { color: #216c65; }
 #post img { max-width: 100%; height: auto; }
 #post pre { overflow-x: auto; }
+
+/* Monochrome editorial palette */
+html { background: #fafafa; }
+body { color: #191919; }
+header { background: #171717; color: #fff; border-radius: 4px; box-shadow: none; }
+header::before { color: #bdbdbd; }
+header::after { border-color: rgba(255,255,255,.14); box-shadow: 0 0 0 42px rgba(255,255,255,.025), 0 0 0 84px rgba(255,255,255,.02); }
+header p { color: #d6d6d6; }
+h2 { color: #555; }
+#about p, #post { color: #292929; }
+#projects ul, #projects li, #blog ul, #blog li { border-color: #d5d5d5; }
+#projects a, #blog a { color: #1b1b1b; font-weight: 500; }
+#projects a::after, #blog a::after { color: #666; }
+#projects a:hover, #blog a:hover { color: #606060; }
+a:focus-visible { outline-color: #333; }
+footer { border: 0; border-top: 1px solid #d5d5d5; border-radius: 0; padding: 24px 4px; background: transparent; color: #666; }
+footer a, #post a { color: #252525; }
+footer a:hover, #post a:hover { color: #666; }
+#post h2, #post h3 { color: #191919; }
