@@ -1,0 +1,31 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Blog — Zhaolong Zhang</title>
+        <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+    </head>
+    <body>
+        <header>
+            <h1>Blog</h1>
+            <p>Opinions and ideas</p>
+        </header>
+        <section id="blog">
+            <h2>Posts</h2>
+            {% if site.posts.size > 0 %}
+            <ul>
+                {% for post in site.posts %}
+                <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }} — {{ post.date | date: "%B %-d, %Y" }}</a></li>
+                {% endfor %}
+                </ul>
+                {% else %}
+                <p>No posts yet.</p>
+                {% endif %}
+            </section>
+            <footer><p><a href="{{ '/' | relative_url }}">Back to home</a></p></footer>
+            </body>
+            </html>

@@ -20,3 +20,14 @@ footer p { margin: 0; }
 footer a { color: #216c65; font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
 footer a:hover { color: #103f3c; }
 @media (max-width: 600px) { section { padding-top: 38px; } header { border-radius: 18px; } header::after { opacity: .6; right: -190px; } footer { margin-top: 40px; flex-direction: column; } }
+#blog ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid #c9d9d4; }
+#blog li { border-bottom: 1px solid #c9d9d4; }
+#blog a { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 20px 4px; color: #183b48; font-size: 1.05rem; font-weight: 600; text-decoration: none; transition: color .2s, padding .2s; }
+#blog a::after { content: "↗"; color: #368579; font-size: 1.25rem; flex: none; }
+#blog a:hover { color: #21796d; padding-left: 12px; }
+#post { max-width: 70ch; padding: 55px 4px; color: #263f49; font: 400 1.15rem/1.7 Georgia, serif; overflow-wrap: break-word; }
+#post h2, #post h3 { color: #18313e; font-family: Georgia, serif; letter-spacing: normal; text-transform: none; }
+#post h2 { font-size: 1.6rem; }
+#post a { color: #216c65; }
+#post img { max-width: 100%; height: auto; }
+#post pre { overflow-x: auto; }

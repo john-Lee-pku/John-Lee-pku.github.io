@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>{{ page.title | escape }} — Zhaolong Zhang</title>
+        <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+    </head>
+    <body>
+        <header>
+            <h1>{{ page.title | escape }}</h1>
+            <p>{{ page.date | date: "%B %-d, %Y" }}</p>
+        </header>
+        <article id="post">
+            {{ content }}
+        </article>
+        <footer>
+            <p><a href="{{ '/blog.html' | relative_url }}">Back to blog</a></p>
+            <p><a href="{{ '/' | relative_url }}">Home</a></p>
+        </footer>
+    </body>
+    </html>
