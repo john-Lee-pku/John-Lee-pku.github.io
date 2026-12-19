@@ -4,7 +4,7 @@ title: "A First Note on Lattice Field Theory"
 published: true
 ---
 
-*Prototype — sample text for preview only.*
+*<span style="font-size: 2em;">P</span>rototype — sample text for preview only.*
 
 Lattice field theory represents spacetime by a discrete grid. This makes it possible to study quantum fields numerically, while the continuum limit connects results back to the theory in continuous spacetime.
 
