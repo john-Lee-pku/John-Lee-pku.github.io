@@ -4,9 +4,7 @@ title: "On papers written by generative AI"
 published: true
 ---
 
-*<span style="font-size: 2em;">P</span>rototype — sample text for preview only.*
-
-With the development of generative AI, papers in theoretical physics are getting longer and longer. In my experience researching Lattice Chiral Gauge Theory, since Craig successfully solved the problem of constructing the non-Abelian case (100+ pages, I remember), there has been a series of follow-up research works presented in a long paper (apparently written using generative AI). I would like to express my personal concern about that phenomenon, because it is easy to agree that few people would read that paper without using AI.
+<span style="font-size: 2em;">W</span>ith the development of generative AI, papers in theoretical physics are getting longer and longer. In my experience researching Lattice Chiral Gauge Theory, since Craig successfully solved the problem of constructing the non-Abelian case (100+ pages, I remember), there has been a series of follow-up research works presented in a long paper (apparently written using generative AI). I would like to express my personal concern about that phenomenon, because it is easy to agree that few people would read that paper without using AI.
 
 It's hard to imagine: if papers are not written in a human-friendly style, what's the point of academic journals? If one compares a scientific paper with a work of fiction, the reader would prefer to read the fiction itself rather than just reading the AI's summary, because reading only the summary would lose the fun of reading the fiction. In fact, there are so many things more important than the story itself that it is hard to enumerate them here one by one. For example, every author's writing style is different, even in their choice of words. Sometimes we prefer to read a book by a particular fiction writer just because they have their own style, and a familiar reader would immediately distinguish the author's work after just a few sentences (we could also immediately tell whether a paper is written directly by AI now, LOL). That's one of the amazing things about a human-written book.
 
