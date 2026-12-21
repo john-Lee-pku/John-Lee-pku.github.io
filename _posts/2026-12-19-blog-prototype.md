@@ -12,6 +12,6 @@ So instead of the predicted future of "Science on Github", I would still prefer 
 
 ## References
 
-[1] Nathaniel Craig, "A gauge-invariant measure for lattice chiral fermions," arXiv:2610.09093 (2026). https://arxiv.org/abs/2610.09093
+[1] Nathaniel Craig, "A gauge-invariant measure for lattice chiral fermions," arXiv:2610.09093 (2026). <https://arxiv.org/abs/2610.09093>
 
-[2] Robert Garisto and Rafael Fernandes, "Editorial]: Selectivity in the Age of Generative Artificial Intelligence," Physical Review Letters 137, 240001 (2026). https://link.aps.org/doi/10.1103/d8tq-vyd7
+[2] Robert Garisto and Rafael Fernandes, "Editorial]: Selectivity in the Age of Generative Artificial Intelligence," Physical Review Letters 137, 240001 (2026). <https://link.aps.org/doi/10.1103/d8tq-vyd7>
